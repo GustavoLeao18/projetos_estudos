@@ -1,0 +1,156 @@
+:root {
+  --background: #F5F4F0;
+  --border: #D9D9D9;
+  --text-primary: #1B1B1B;
+  --text-secondary: #333333;
+  --text-tertiary: #696969;
+  --text-headline: #E1624F;
+  --blue: #0C51A7;
+  --orange: #E95E10;
+  --pink: #E5245E;
+  --purple: #591B98;
+  font-family: "Open Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--background);
+  padding: 88px 200px 48px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+h3 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+p {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.headline {
+  color: var(--text-headline);
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  font-size: 16px;
+  font-style: italic;
+}
+
+.blue {
+  color: var(--blue);
+}
+
+.purple {
+  color: var(--purple);
+}
+
+.pink {
+  color: var(--pink);
+}
+
+.orange {
+  color: var(--orange);
+}
+
+.page img {
+  margin-bottom: 20px;
+  width: 100%;
+  border-radius: 28px;
+  max-height: 350px;
+  object-fit: cover;
+}
+
+.page p + p {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.page ul li::marker {
+  color: black;
+}
+
+.page ul {
+  font-weight: bold;
+  padding-left: 30px;
+}
+
+.presentation {
+  margin-bottom: 40px;
+}
+
+.presentation img {
+  max-height: max-content;
+  margin-bottom: 24px;
+  max-height: 850px;
+}
+
+.presentation img + p {
+  text-align: center;
+}
+
+.page main {
+  padding-top: 64px;
+  border-top: var(--border) solid 1px;
+}
+
+.divisao {
+  margin: 50px auto;
+  width: 5%;
+  height: 2px;
+  background-color: var(--text-secondary);
+
+}
+
+.segundo {
+  padding-top: 10px;
+}
+
+.terceiro {
+  padding-top: 10px;
+  padding-bottom: 40px;
+  border-bottom: solid var(--border) 1px;
+}
+
+.fechamento {
+  margin-top: 40px;
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+footer {
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+}
+
+footer img {
+  vertical-align: middle;
+}
+
+@media (max-width: 1024px) {
+  body {
+    padding: 88px 50px 48px;
+  }
+}
