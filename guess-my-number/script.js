@@ -7,7 +7,7 @@ function displayContent (element, text) {
 
 // Function to take an random number
 function number () {
-  return(Math.trunc(Math.random() * 20) + 2);
+  return(Math.trunc(Math.random() * 20) + 1);
 }
 
 let secretNumber = number();
