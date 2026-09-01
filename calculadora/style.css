@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vw;
+  background-color: rgb(228, 228, 228);
+}
+
+.calculadora {
+  width: 350px;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.calculadora .visor {
+  background-color: #524b4b;
+  width: 100%;
+  height: 28%;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  padding-right: 1.5rem;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.calculadora .visor .numero-visor {
+  font-size: 50px;
+  font-weight: 500;
+  color: white;
+}
+
+.calculadora .numeros {
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  border-radius: 0px 0px 15px 15px;
+}
+
+.calculadora .numeros .esquerda {
+  background-color: rgb(158, 158, 158);
+  width: 75%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0px 0px 0px 15px;
+}
+
+.calculadora .numeros .esquerda .linha {
+  display: flex;
+  width: 100%;
+  height: 20%;
+}
+
+.calculadora .numeros .esquerda .button {
+  width: 33.4%;
+  font-size: 30px;
+  font-weight: 700;
+  border-width: 0px 0px 1px 1px;
+  border-style: solid;
+  border-color: rgb(70, 70, 70);
+  background-color: rgb(129, 129, 129);
+  color: white;
+  cursor: pointer;
+}
+
+.calculadora .numeros .esquerda .linha-1 .button {
+  background-color: #616161;
+}
+
+.calculadora .numeros .esquerda .zero {
+  width: 66.7%;
+  border-radius: 0px 0px 0px 15px;
+}
+
+.calculadora .numeros .direita {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0px 0px 15px 0px;
+  
+}
+
+.calculadora .numeros .direita .button {
+  width: 100%;
+  height: 20%;
+  font-size: 30px;
+  font-weight: 700;
+  border-width: 0px 1px 1px 1px;
+  border-style: solid;
+  border-color: rgb(70, 70, 70);
+  background-color: rgb(228, 157, 5);
+  color: white;
+  cursor: pointer;
+}
+
+.calculadora .numeros .direita .button.active {
+  background-color: #d0d0d0;
+  box-shadow: 0 1px #666; /* Reduz a sombra */
+  transform: translateY(3px); /* Move o botão para baixo */
+}
+
+.calculadora .numeros .direita .result {
+  border-radius: 0px 0px 15px 0px;
+}
