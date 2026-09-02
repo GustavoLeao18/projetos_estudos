@@ -66,19 +66,18 @@ button:hover {
   background-color: #95a5a6;
 }
 
-
-.operador:hover { background-color: #e67e22; }
-
-.ac:hover, .ce:hover { background-color: #c0392b; }
-
 .grey:hover { 
-  background-color: rgb(156, 156, 156); 
+  background-color: rgb(129, 129, 129); 
 }
 
 .orange:hover {
-  background-color: rgb(255, 196, 86);
+  background-color: rgb(253, 191, 76);
 }
 
 .numero:hover {
+  background-color: rgb(214, 214, 214);
+}
+
+.ponto:hover {
   background-color: rgb(214, 214, 214);
 }
