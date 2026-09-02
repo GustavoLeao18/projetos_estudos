@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+
+.calculadora {
+  background-color: rgb(3, 3, 3);
+  height: 500px;
+  width: 400px;
+  border-radius: 10px;
+  border: solid 1px black;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.calculadora .visor {
+  width: 100%;
+  height: 20%;
+  background-color: rgb(255, 252, 236);
+  color: black;
+  padding: 30px;
+  text-align: right;
+  font-size: 45px;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.calculadora .botoes {
+  height: 80%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  grid-gap: 10px;
+  padding-top: 1rem;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.button {
+  font-size: 24px;
+  border-width: 1px;
+  cursor: pointer;
+  border: none;
+  background-color: rgb(204, 204, 204);
+}
+
+.orange {
+  background-color: rgb(255, 172, 18);
+}
+
+.grey {
+  background-color: rgb(114, 114, 114);
+}
+
+button:hover {
+  background-color: #95a5a6;
+}
+
+
+.operador:hover { background-color: #e67e22; }
+
+.ac:hover, .ce:hover { background-color: #c0392b; }
+
+.grey:hover { 
+  background-color: rgb(156, 156, 156); 
+}
+
+.orange:hover {
+  background-color: rgb(255, 196, 86);
+}
+
+.numero:hover {
+  background-color: rgb(214, 214, 214);
+}
