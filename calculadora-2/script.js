@@ -105,4 +105,3 @@ ac.addEventListener('click', function () {
   operador = '';
 })
 
-
