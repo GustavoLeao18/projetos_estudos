@@ -31,33 +31,14 @@ function trocar () {
   }
 }
 
-function imgDado () {
-  dado.classList.remove('hidden');
-  switch (numero) {
-    case 1:
-      dado.src = 'src/dice-1.png';
-      break;
-    case 2:
-      dado.src = 'src/dice-2.png';
-      break;
-    case 3: 
-      dado.src = 'src/dice-3.png';
-      break;
-    case 4: 
-      dado.src = 'src/dice-4.png';
-      break;
-    case 5: 
-      dado.src = 'src/dice-5.png';
-      break;
-    case 6:
-      dado.src = 'src/dice-6.png';
-      break;
-  }
-}
-
 function roll () {
-  numero = Math.trunc(Math.random() * 6 + 1);
-  imgDado();
+  // Generating a random number
+  const numero = Math.trunc(Math.random() * 6 + 1);
+
+  // Display Dice
+  dado.classList.remove('hidden');
+  dado.src = `src/dice-${numero}.png`;
+
   if (currentPlayer === 0) {
     current0 += numero;
     currentScore0.textContent = current0;
@@ -135,7 +116,7 @@ function winner () {
 }
 
 // Inicio
-let numero, currentPlayer, current0, current1, total0, total1;
+let currentPlayer, current0, current1, total0, total1;
 let win = false;
 
 newGame();
